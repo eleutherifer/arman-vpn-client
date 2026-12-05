@@ -27,14 +27,14 @@ runs:
         set -euo pipefail
         pinned() {
           case "$1" in
-            aether-android-arm64-v8a.tar.gz) echo dbe7bea305b97f6dcfa60729329a0ca96b05b76a09103e7ad3d6b01f13f11392 ;;
-            aether-android-armeabi-v7a.tar.gz) echo 2bdae3a1d70c3be9a302ea7b9b03bac8b9146925700451f4bccfcc8008fe9987 ;;
-            aether-android-x86_64.tar.gz) echo 0c72c90d87b4d67850fbfdb458a5df696278d9c1adeca1dbbc046ba8a6cd1fd2 ;;
-            aether-linux-arm64.tar.gz) echo 1a8e3725457be88d598cf6cf1d11e4b1fb0c5dbd98005f62c0961ead076042f0 ;;
-            aether-linux-x86_64.tar.gz) echo b9553e5960675f655e553cb55aea5508e44918d2378747adafb831d2a7855d0c ;;
-            aether-macos-arm64.tar.gz) echo d7f18bda5429ab38c9a3bb0b6b59025947d1f357c3f11b19ad162d4199143346 ;;
-            aether-macos-x86_64.tar.gz) echo 698f89de2129f193f3db76d399bb4110015e8315d2453623d584ca56ff5e0462 ;;
-            aether-windows-x86_64.zip) echo 2375c742c4e34e7bc3d6e96f9d4292b389ed9fd6ff6898c4eb481c409fded1fe ;;
+            aether-android-arm64-v8a.tar.gz) echo d248273039b0651fd099a61228aa701c6e4a7d0d9d97965f61122178dc652672 ;;
+            aether-android-armeabi-v7a.tar.gz) echo 85db16282b0ee3466199edfabd8b8a8811a13f93010335e73c21a5d746022ea1 ;;
+            aether-android-x86_64.tar.gz) echo d98e4db518837fa4f5eb227220bbd02116075cbd680cf9a6b3844f8d79387cd1 ;;
+            aether-linux-arm64.tar.gz) echo 20cbc46a78e5a6105dac584cbd3783e8ba4f660436ffd070e15c53e60788fc25 ;;
+            aether-linux-x86_64.tar.gz) echo c0b31cf8ff6fef927bde763aed97ce5a60ada3222fd13b3a39894f4d6e9e6297 ;;
+            aether-macos-arm64.tar.gz) echo 16d2c49ded531f918e4a9cc3708942d19aa0cbb105934b68badf0cd1bfb593b7 ;;
+            aether-macos-x86_64.tar.gz) echo c63a322e47a69fd35d89f426f81ee4b7c94123ce55b710c3787adda7aebc35e1 ;;
+            aether-windows-x86_64.zip) echo 86eef67b59df5e60884121efae40372adba8afdcb25832d41b9b13d2c1faeda7 ;;
             *) echo "no pinned checksum for $1" >&2; return 1 ;;
           esac
         }
